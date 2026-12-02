@@ -1,0 +1,33 @@
+# Option A v2 left bracket: clearance and Z-headroom check, 2026-12-01
+# Script: scripts/bracket_v2_clearance_and_headroom_check.py against hartk1213 2.4r2-350.step
+# Reading it:
+#  - 'Z Idler B (2)' hits are frame-fixed parts at the TOP of the frame; they only matter near max Z. See the headroom lines.
+#  - Z belt 0.01 mm3 = edge contact at the clamp, same as the stock clamp (0.03 mm3).
+#  - 0.00 to the M5x16 BHCS = the screw heads seat in the counterbores (intended).
+#  - 426 mm line = a rail screw on the right-hand vertical, not relevant.
+
+== interference (mm3); parts with no overlap are not listed ==
+     0.01  zbelt@pose     624 Z Assembly:1/Z Belt Drive B(Mirror) (1):1/Z Belt (1) (2):1/Z Belt (1) (2)
+   170.21  frame swept    625 dler B (2):1/Z Tensioner 9mm (2):1/GT2 20T Idler 9mm (2):1/GT2 20T Idler 9mm (2)
+   103.82  frame swept    626 oner 9mm (2):1/GT2 20T Idler Gates 9mm (1) (2):1/GT2 20T Idler Gates 9mm (1) (2)
+   304.49  frame swept    627 /Z Idler B (2):1/Z Tensioner 9mm (2):1/M5x30 BHCS (22) (2):1/M5x30 BHCS (22) (2)
+  2737.62  frame swept    628  Drive B(Mirror) (1):1/Z Idler B (2):1/Z Tensioner 9mm (2):1/=>[0:1:1:727]/SOLID
+    36.19  frame swept    629 dler B (2):1/Z Tensioner 6mm (2):1/GT2 20T Idler (5) (2):1/GT2 20T Idler (5) (2)
+  3293.28  frame swept    630  Drive B(Mirror) (1):1/Z Idler B (2):1/Z Tensioner 6mm (2):1/=>[0:1:1:730]/SOLID
+
+== Z headroom above the CAD pose before touching the top Z idler ==
+stock gantry corner: 327.6 mm
+v2 bracket         : 314.1 mm
+
+== minimum distances (mm) ==
+  1.00  SOLID
+  1.60  M5x40 SHCS (1)
+  0.00  M5x16 BHCS
+  0.00  M5x16 BHCS (13)
+  0.20  Front Idler B Top
+  0.00  Z Belt (1) (2)
+  1.00  SOLID
+  1.99  M3x8 SHCS (146) (1) (1) (1)
+426.00  M3x8 SHCS (146) (1) (2)
+  1.00  HFSB5-2020-430-LCP-RCP (3)(Mirror)(Mirror)
+ 14.94  XY joint left at front stop

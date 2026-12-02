@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Large third-party CAD (download links in README)
+cad/reference/monolith-gantry_AWD-6mm-FT-NP_350_export.step
+*.step.zip
+
+# Python
+__pycache__/
+*.pyc
