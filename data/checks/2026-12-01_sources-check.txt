@@ -1,0 +1,41 @@
+# Sources check 2026-12-02
+# OK = unchanged since we took the files; UPDATED = upstream changed, review before using.
+
+[yudx] YUDX tool changer (main project)
+    CAD/Dock.step: OK 857d552 (2026-10-25)
+    CAD/Tool.step: OK 857d552 (2026-10-25)
+    CAD/Toolhead.step: OK 857d552 (2026-10-25)
+    STLs: OK 9b0f1b3 (2026-10-02)
+    Gcode: OK 7bd0377 (2026-10-25)
+    YUDX Assembly Instruction.pdf: OK 88c96c1 (2026-08-13)
+    BOM.xlsx: OK 857d552 (2026-10-25)
+    UPDATE.md: OK 9b0f1b3 (2026-10-02)
+    local clone ~/development/YUDX-tool-changer: not found
+
+[voron24-350-cad] Voron 2.4 r2 350 full assembly STEP
+    Voron Mods/Voron 2-Trident/2.4/350_CAD_assembly: OK 7da3f19 (2023-01-17)
+
+[voron24-250-cad] Voron 2.4 r2 250 assembly STEP (official)
+    CAD: NOT RECORDED -> pinned e64c83b (2023-09-07)
+
+[draftshift-doorbuffer] DoorBuffer V2 (Stock Voron, 350, Short docks)
+    STL/Stock Voron/Short docks/350: OK 5ddef1b (2024-09-29)
+
+[wmac001-reverse] YUDX reverse-mount fork
+    (whole repo): NOT RECORDED -> pinned 40f8e14 (2026-11-18)
+
+[hartk1213-indx-reverse-gantry] Bondtech INDX reverse-mounted gantry for Voron 2.4
+    manual check: https://www.printables.com/model/1762005-bondtech-indx-reverse-mounted-gantry-for-voron-v24  (recorded page date: 2026-08-24)
+
+[krick-indx-zclamp] Voron 2.4 INDX front adapter mod - Z belt clamp mounting
+    manual check: https://www.printables.com/model/1801616-voron-24-indx-front-adapter-mod-z-belt-clamp-mount  (recorded page date: 2026-09-24)
+
+[wassabichan-indx-front] Voron 2.4 Bondtech INDX front adapter
+    manual check: https://www.printables.com/model/1698903-voron-24-bondtech-indx-front-adapter  (recorded page date: 2026-08-21)
+
+[monolith-gantry-export] Monolith gantry (AWD, 6 mm, front rail, 350) STEP export
+    manual check: FILL IN: where the Monolith CAD was downloaded  (recorded page date: none)
+
+[discord-corner-bracket] parking_rack_corner_bracket (YUDX Discord)
+    manual check: FILL IN: Discord message link  (recorded page date: none)
+

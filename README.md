@@ -29,6 +29,7 @@ Working files for converting a Voron 2.4 350 to the [YUDX tool changer](https://
 | `print-profiles/` | Slicer settings per printed part — Phase 3 |
 | `test-logs/` | Tool-change, calibration and reliability runs — Phases 7–8 |
 | `content/` | Minimal 3DP drafts — Phase 9 |
+| `SOURCES.md` | Every third-party source: link, version used, license, credit lines for videos. Generated from `data/sources.json` |
 | `SYNC-PENDING.md` | Files made while this folder was unreachable, waiting to be copied in |
 | `docs/project-instructions.md` | Text of the claude.ai project instructions that make this folder the source of truth |
 
@@ -37,6 +38,11 @@ Working files for converting a Voron 2.4 350 to the [YUDX tool changer](https://
 - Voron 2.4 r2 350 assembly STEP (hartk1213): https://github.com/hartk1213/MISC/tree/main/Voron%20Mods/Voron%202-Trident/2.4/350_CAD_assembly
 - hartk1213 INDX reverse gantry: `~/Downloads/bondtech-indx-reverse-mounted-gantry-for-voron-v24-model_files` (Printables 1762005)
 - YUDX repo and wmac001 reverse fork: `~/development/YUDX-tool-changer`, https://github.com/wmac001/YUDX-tool-changer-reverse
+
+## Sources and latest files
+- Every third-party file, design or idea gets an entry in `data/sources.json` (link, author, version, license, credit line). Then run `python3 scripts/sources.py render`.
+- Before using or printing third-party files, run `python3 scripts/sources.py check`. It reports `OK` or `UPDATED` per file and whether `~/development/YUDX-tool-changer` is behind upstream. After pulling new files: `python3 scripts/sources.py accept <id>`.
+- Video descriptions: copy the credit block from `SOURCES.md`.
 
 ## Naming
 - Versions: `cad/<part>/vN/` is current, `archive-vN/` is superseded. File names end in `_vN`.

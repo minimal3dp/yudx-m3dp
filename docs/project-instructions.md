@@ -14,7 +14,10 @@ Path: `/Users/wilsonm/development/yudx-m3dp` on my MacBook Pro (device "macbookp
 2. **The folder wins.** If the folder, the claude.ai project docs and the build-guide artifact disagree, the folder is right. Update the others from it.
 3. **Every file you make goes in the folder**, in the right subfolder below. That includes CAD, scripts, drawings, check logs, notes, configs, profiles and drafts. Sending a file in chat doesn't count as saving it.
 4. **Never overwrite or delete my files without asking.** Read a file before replacing it. Move superseded files to an archive folder instead of deleting them.
-5. **End of every session that changed something**
+5. **Sources and latest files**
+   - Record every third-party file, design or idea in `data/sources.json`: link, author, version (commit or page date), license, credit line. Then run `python3 scripts/sources.py render`.
+   - Before using, printing or designing from third-party files, run `python3 scripts/sources.py check`, and tell me about anything marked `UPDATED` or `NOT RECORDED`.
+6. **End of every session that changed something**
    - Write or update a dated build note: problem, cause, fix, files changed, next steps.
    - Update the README status and checklist.
    - Mirror changed design notes to the matching claude.ai project doc.
@@ -54,14 +57,16 @@ Path: `/Users/wilsonm/development/yudx-m3dp` on my MacBook Pro (device "macbookp
 
 ## Version control
 - `yudx-m3dp` is its own private git repo. Large third-party STEPs are git-ignored and listed in the README with their download links.
-- Claude doesn't run git commands in the folder. At the end of a session, Claude gives me the commit message, and I commit.
+- Claude commits in the folder when I ask, with a descriptive message. I push (`git push`); Claude never pushes, force-pushes, rewrites history or deletes branches.
+- If I haven't asked for a commit, Claude ends the session with a suggested commit message.
+- Remote: https://github.com/minimal3dp/yudx-m3dp (branch `main`).
 - Fork: `minimal3dp/YUDX-tool-changer`, branch `m3dp`. When a build note is ready to publish, Claude tells me which files to copy into the fork's `docs/`.
 
 ## My printer as it is now
 - Voron 2.4 350: Voron Tap, BTT Manta M8P, MGN12 X rail, 320 W PSU, Stealthburner with a BIQU Panda Revo hotend
 - Runs Klipper. I am not switching to RepRapFirmware.
 - Spares: 2 BTT EBB SB2209 boards, 2 BTT Eddy probes, a 24 V 400–500 W PSU, Galileo 2 and Stealthburner parts, an unused FYSETC Tapchanger kit
-- Other printers for printing parts: Sovol SV08, Mercury One.1
+- Other printers for printing parts: Creality K2 Plus (main printer for YUDX parts), Sovol SV08, Mercury One.1
 
 ## Facts about the YUDX project
 - A conversion for the Voron 2.4 and Trident. Docks use one-way bearings, and each tool has its own heater and thermistor, so parked tools can preheat.
