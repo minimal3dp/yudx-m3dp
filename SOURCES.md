@@ -14,8 +14,8 @@ Every third-party file, design or idea used in this build. Generated from `data/
 | [Bondtech INDX reverse-mounted gantry for Voron 2.4](https://www.printables.com/model/1762005-bondtech-indx-reverse-mounted-gantry-for-voron-v24) | hartk1213 | page updated 2026-08-24 | 2026-11-27 | see Printables page | Option E study; rejected. | `~/Downloads/bondtech-indx-reverse-mounted-gantry-for-voron-v24-model_files`<br>`data/cad-bounding-boxes/hartk1213-indx-reverse-gantry_bboxes.json` |
 | [Voron 2.4 INDX front adapter mod - Z belt clamp mounting](https://www.printables.com/model/1801616-voron-24-indx-front-adapter-mod-z-belt-clamp-mount) | Tyler Krick | page updated 2026-09-24 | 2026-12-01 | GPL-3.0 | Idea source for Option A v2 (bracket replaces the upper Z belt clamp). No files used. | - |
 | [Voron 2.4 Bondtech INDX front adapter](https://www.printables.com/model/1698903-voron-24-bondtech-indx-front-adapter) | Wassabichan | page updated 2026-08-21 | 2026-12-01 | GPL-3.0 | Reviewed; original of the Krick mod. No files used. | - |
-| [Monolith gantry (AWD, 6 mm, front rail, 350) STEP export](FILL IN: where the Monolith CAD was downloaded) | Monolith project (source not recorded) | n/a | 2026-11-27 | FILL IN | Monolith study; rejected. | `cad/reference/monolith-gantry_AWD-6mm-FT-NP_350_export.step (git-ignored)`<br>`data/cad-bounding-boxes/monolith-awd-350_bboxes.json` |
-| [parking_rack_corner_bracket (YUDX Discord)](FILL IN: Discord message link) | FILL IN (Discord poster) | n/a | 2026-11-27 | FILL IN | Showed the designer's bar-on-gantry-extrusion layout; can't be used on a stock V2.4. | `cad/reference/discord_parking_rack_corner_bracket.step` |
+| [Monolith gantry (AWD, 6 mm, front rail, 350) STEP export](https://github.com/Monolith3D/Monolith_Gantry) | Monolith3D | n/a | 2026-11-27 | see repo (not checked) | Monolith study; rejected. | `cad/reference/monolith-gantry_AWD-6mm-FT-NP_350_export.step (git-ignored)`<br>`data/cad-bounding-boxes/monolith-awd-350_bboxes.json` |
+| [parking_rack_corner_bracket (YUDX Discord)](YUDX project Discord (message link not recorded)) | unknown (YUDX Discord) | n/a | 2026-11-27 | unknown | Showed the designer's bar-on-gantry-extrusion layout; can't be used on a stock V2.4. | `cad/reference/discord_parking_rack_corner_bracket.step` |
 
 ## Notes
 
@@ -24,6 +24,8 @@ Every third-party file, design or idea used in this build. Generated from `data/
 - **Voron 2.4 r2 250 assembly STEP (official):** Version used on 2026-11-27 wasn't recorded; run `sources.py check --pin` to record the current one.
 - **DoorBuffer V2 (Stock Voron, 350, Short docks):** Repo HEAD at retrieval: d712885 (2026-02-17). We don't use their crossbar.
 - **YUDX reverse-mount fork:** Version used on 2026-11-27 wasn't recorded.
+- **Monolith gantry (AWD, 6 mm, front rail, 350) STEP export:** Exact download location and version weren't recorded; this repo is the project's public home (inferred, from the LDO kit page). Rejected option, so no files are used in the build.
+- **parking_rack_corner_bracket (YUDX Discord):** Source details unknown. Only used to understand the designer's layout; nothing from it is in the build.
 
 ## Credits for video descriptions and posts
 
@@ -36,12 +38,9 @@ YUDX reverse fork by wmac001 - https://github.com/wmac001/YUDX-tool-changer-reve
 INDX reverse gantry by hartk1213 - https://www.printables.com/model/1762005
 Integrated Z-belt-clamp idea from Tyler Krick's INDX adapter mod - https://www.printables.com/model/1801616
 INDX front adapter by Wassabichan - https://www.printables.com/model/1698903
+Monolith Gantry by Monolith3D - https://github.com/Monolith3D/Monolith_Gantry (not used in the build)
+parking_rack_corner_bracket shared on the YUDX Discord (not used in the build)
 ```
-
-## Missing source details
-
-- Monolith gantry (AWD, 6 mm, front rail, 350) STEP export: link, author or license not recorded. Fill in `data/sources.json`.
-- parking_rack_corner_bracket (YUDX Discord): link, author or license not recorded. Fill in `data/sources.json`.
 
 ## Reviewed, not used
 

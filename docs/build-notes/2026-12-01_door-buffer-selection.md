@@ -27,5 +27,5 @@ Use the DraftShift DoorBuffer V2: Stock Voron, 350, "Short docks" set.
 - `data/sources.json`, `SOURCES.md` (source link, version and license)
 
 ## Next
-1. Confirm you have the stock Voron door (not ClickyClack or another mod). Other doors need a different STL set.
+1. ~~Confirm the stock Voron door.~~ Confirmed 2026-12-01: stock doors, so this STL set is correct.
 2. Print on the Creality K2 Plus (350 mm bed fits the 276 mm parts). Calibrate shrinkage first, then print in ABS or ASA.

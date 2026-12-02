@@ -55,5 +55,5 @@ Draft **v2**, inferred from CAD, **not yet test printed**. Before printing:
 2. Compare the 2026-11-27 corner photos with the CAD clamp: 20 × 28 mm, M5 screws 15.5 mm apart.
 3. Measure the bar's real length.
 4. Installing v2 releases each Z belt end: support the gantry, mark the tooth, re-clamp on the same tooth, then QGL.
-5. Door spacer: DraftShift DoorBuffer V2 (20 mm), `cad/reference/draftshift-doorbuffer-v2_350_stock-door_short/`. Confirm the printer has the stock Voron door.
+5. Door spacer: DraftShift DoorBuffer V2 (20 mm), `cad/reference/draftshift-doorbuffer-v2_350_stock-door_short/`. Stock Voron doors confirmed (2026-12-01).
 Details: `docs/project-notes/yudx-optionA-bracket-design.md`.

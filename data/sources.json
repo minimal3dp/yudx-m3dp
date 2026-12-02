@@ -190,31 +190,33 @@
     {
       "id": "monolith-gantry-export",
       "name": "Monolith gantry (AWD, 6 mm, front rail, 350) STEP export",
-      "author": "Monolith project (source not recorded)",
+      "author": "Monolith3D",
       "kind": "manual",
-      "url": "FILL IN: where the Monolith CAD was downloaded",
-      "license": "FILL IN",
+      "url": "https://github.com/Monolith3D/Monolith_Gantry",
+      "license": "see repo (not checked)",
       "retrieved": "2026-11-27",
       "used_for": "Monolith study; rejected.",
       "local_paths": [
         "cad/reference/monolith-gantry_AWD-6mm-FT-NP_350_export.step (git-ignored)",
         "data/cad-bounding-boxes/monolith-awd-350_bboxes.json"
       ],
-      "credit": "FILL IN"
+      "credit": "Monolith Gantry by Monolith3D - https://github.com/Monolith3D/Monolith_Gantry (not used in the build)",
+      "notes": "Exact download location and version weren't recorded; this repo is the project's public home (inferred, from the LDO kit page). Rejected option, so no files are used in the build."
     },
     {
       "id": "discord-corner-bracket",
       "name": "parking_rack_corner_bracket (YUDX Discord)",
-      "author": "FILL IN (Discord poster)",
+      "author": "unknown (YUDX Discord)",
       "kind": "manual",
-      "url": "FILL IN: Discord message link",
-      "license": "FILL IN",
+      "url": "YUDX project Discord (message link not recorded)",
+      "license": "unknown",
       "retrieved": "2026-11-27",
       "used_for": "Showed the designer's bar-on-gantry-extrusion layout; can't be used on a stock V2.4.",
       "local_paths": [
         "cad/reference/discord_parking_rack_corner_bracket.step"
       ],
-      "credit": "FILL IN"
+      "credit": "parking_rack_corner_bracket shared on the YUDX Discord (not used in the build)",
+      "notes": "Source details unknown. Only used to understand the designer's layout; nothing from it is in the build."
     }
   ],
   "reviewed_not_used": [
